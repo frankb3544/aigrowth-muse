@@ -1,7 +1,8 @@
 /**
- * The weekly live build session: Thursdays, 6:00 PM in Charlotte
- * (America/New_York). Pure helpers — the caller passes "now" in, so no
- * wall-clock reads happen during render.
+ * The monthly live build session: the first Thursday of the month,
+ * 6:00 PM in Charlotte (America/New_York). Training follows on the
+ * second Thursday of the month, also 6:00 PM. Pure helpers — the
+ * caller passes "now" in, so no wall-clock reads happen during render.
  */
 
 const NY_TZ = "America/New_York";
@@ -60,30 +61,55 @@ function nyWallToUtc(
   return guess;
 }
 
-/**
- * Timestamp of the next session start. Today counts when it is a
- * Thursday in New York and 6:00 PM has not yet passed there.
- */
-export function nextSessionTimestamp(nowMs: number): number {
-  const p = nyParts(nowMs);
-  let addDays = (4 - p.weekday + 7) % 7;
-  if (
-    addDays === 0 &&
-    (p.hour > 18 || (p.hour === 18 && (p.minute > 0 || p.second > 0)))
-  ) {
-    addDays = 7;
-  }
-  const date = new Date(Date.UTC(p.year, p.month - 1, p.day + addDays));
-  return nyWallToUtc(
-    date.getUTCFullYear(),
-    date.getUTCMonth() + 1,
-    date.getUTCDate(),
-    18,
-    0,
-  );
+/** Day of the month (1–7) on which the first Thursday falls. */
+function firstThursdayDay(year: number, month: number): number {
+  // Read the weekday of the 1st at midday New York time (midday keeps
+  // the date safely inside the intended day), then step to Thursday.
+  const weekday = nyParts(nyWallToUtc(year, month, 1, 12, 0)).weekday;
+  return 1 + ((4 - weekday + 7) % 7);
 }
 
-/** "Thursday, November 12" — the session date, in New York time. */
+/**
+ * Timestamp of the next 6:00 PM New York session that falls on the
+ * nth Thursday of the month (n = 1 for the build session, 2 for
+ * Training). This month's session counts while it is still ahead;
+ * once it has passed, the countdown rolls to next month's.
+ */
+function nthThursdaySessionTimestamp(nowMs: number, nth: number): number {
+  const p = nyParts(nowMs);
+  let year = p.year;
+  let month = p.month;
+  for (let i = 0; i < 3; i++) {
+    const day = firstThursdayDay(year, month) + (nth - 1) * 7;
+    const ts = nyWallToUtc(year, month, day, 18, 0);
+    if (ts > nowMs) return ts;
+    month += 1;
+    if (month > 12) {
+      month = 1;
+      year += 1;
+    }
+  }
+  // Unreachable in practice — a monthly session is always within reach.
+  return nyWallToUtc(year, month, firstThursdayDay(year, month), 18, 0);
+}
+
+/**
+ * Timestamp of the next live build session start: 6:00 PM New York
+ * time on the first Thursday of the month.
+ */
+export function nextSessionTimestamp(nowMs: number): number {
+  return nthThursdaySessionTimestamp(nowMs, 1);
+}
+
+/**
+ * Timestamp of the next Training session start: 6:00 PM New York time
+ * on the second Thursday of the month.
+ */
+export function nextTrainingTimestamp(nowMs: number): number {
+  return nthThursdaySessionTimestamp(nowMs, 2);
+}
+
+/** "Thursday, January 7" — the session date, in New York time. */
 export function formatSessionDate(ts: number): string {
   return new Intl.DateTimeFormat("en-US", {
     timeZone: NY_TZ,

@@ -33,7 +33,7 @@ export default function LearnPage() {
       <PageHero
         tag="Learn"
         title="Plain words. Real problems. Small wins."
-        intro="Short reads from the work we do every week — the same ideas we teach in the community and build on Thursdays, written down so you can use them whenever. Grouped by who they're for, so you can start where you stand."
+        intro="Short reads from the work we do every week — the same ideas we teach in the community and build at the monthly Thursday sessions, written down so you can use them whenever. Grouped by who they're for, so you can start where you stand."
         theme="notebook"
         note="Notes from the work, kept simple."
         motifVariant={0}

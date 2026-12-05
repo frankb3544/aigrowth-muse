@@ -16,7 +16,7 @@ TikTok: https://www.tiktok.com/@buildaifromhere
 Consulting leads the business. Three offers, in order:
 
 1. Pro AI Audit — $199 (the only published consulting price). A one-on-one diagnostic, built on the RACE walk: how customers find you (Reach), reach you (Acquire), buy from you (Convert), and come back (Expand). It names the single bottleneck costing the business the most and delivers a written plan with the top three automations to build, in order. The client keeps the plan either way. Booking flow: book first, pay after — book at https://cal.com/franklinbellamy/build-ai-from-here
-2. Build Sprint — scoped after the audit (no published price). Builds and deploys the one bottleneck system from the audit plan.
+2. Build It For You — scoped after the audit (no published price). Builds and deploys the one bottleneck system from the audit plan.
 3. Team Program — scoped after the audit (no published price). Ongoing work: evaluations, a weekly sync, and the next bottleneck.
 
 A standing rule across all client-facing AI work: AI drafts, a human reads, then it ships.
@@ -29,7 +29,7 @@ A standing rule across all client-facing AI work: AI drafts, a human reads, then
 
 ## Charlotte programs
 
-- Thursday Build Sessions: a live build every Thursday, 6:00 PM ET, at Collaboration Central, Charlotte, NC — real systems built in public.
+- Thursday Build Sessions: a live build on the 1st Thursday of the month, 6:00 PM ET, at Collaboration Central, Charlotte, NC — real systems built in public. Training sessions run on the 2nd Thursday of the month, same time and place.
 - The Automation Lab: a monthly hands-on session.
 - The Builder's Cohort: a guided group program for builders.
 - Build School: AI sessions for students.
@@ -44,7 +44,7 @@ Q: How does book first, pay after work?
 A: Simple: you book first. Pick a time that suits you and your audit goes on the calendar. After your audit is scheduled, you'll get the payment link to pay the $199 and lock it in. No paying for a call you haven't booked yet.
 
 Q: What happens after the audit?
-A: You get the written plan. From there it's your call: build it yourself with the plan in hand, learn alongside the community, or book a Build Sprint and we'll build the first system with you, in your own tools.
+A: You get the written plan. From there it's your call: build it yourself with the plan in hand, learn alongside the community, or book Build It For You and we'll build the first system with you, in your own tools.
 
 Q: Is the community really free?
 A: Yes. The free group on Skool costs nothing and asks for no card: a daily AI tip, a weekly tool video, starter prompt packs, and a monthly open Q&A. Join, look around, and stay as long as it's useful.

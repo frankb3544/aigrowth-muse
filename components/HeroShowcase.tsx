@@ -65,7 +65,7 @@ const BENCH_CARDS = [
     body: "Exact payouts on every deal, and ideas turned into plans.",
   },
   {
-    tag: "Thursdays",
+    tag: "First Thursday",
     title: "We build in public",
     body: "A real system, built live at Collaboration Central, Charlotte.",
   },
@@ -157,7 +157,7 @@ export default function HeroShowcase() {
               <span className="absolute h-full w-full animate-ping rounded-full bg-brand-amber/70" />
               <span className="h-2 w-2 rounded-full bg-brand-amber" />
             </span>
-            Live Thursdays
+            Live 1st Thursdays
           </span>
         </div>
 

@@ -17,7 +17,7 @@ export default function ToolsPage() {
       <PageHero
         tag="Our tools"
         title="We don't just teach it. We build it."
-        intro="Every tool below is one we made — most of them started as a Thursday build or a bottleneck in a business we work with. Open one up and see what it does."
+        intro="Every tool below is one we made — most of them started in a live build session or as a bottleneck in a business we work with. Open one up and see what it does."
         theme="bench"
         note="The bench, drawer by drawer."
         motifVariant={5}

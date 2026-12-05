@@ -1,19 +1,19 @@
 # Build AI From Here
 
-> Build AI From Here (AI Growth Community LLC) teaches practical AI to Charlotte-area small businesses, real estate professionals, and everyday people — no coding, no overwhelm, just practical AI, one small win at a time. It offers AI consulting led by the $199 Pro AI Audit, a free-and-Premium community on Skool, live weekly build sessions in Charlotte, NC, and a bench of its own AI tools.
+> Build AI From Here (AI Growth Community LLC) teaches practical AI to Charlotte-area small businesses, real estate professionals, and everyday people — no coding, no overwhelm, just practical AI, one small win at a time. It offers AI consulting led by the $199 Pro AI Audit, a free-and-Premium community on Skool, live monthly build sessions in Charlotte, NC, and a bench of its own AI tools.
 
 Key facts:
 - Location: Charlotte, North Carolina (serving Charlotte, Concord, and Cabarrus County)
 - Run by: Frank and Rico, two AI product builders
 - Headline offer: Pro AI Audit, $199 — a one-on-one diagnostic that names the single bottleneck costing a business the most and hands over a written plan. Book first, pay after.
 - Community: Build AI From Here on Skool — Free tier (daily AI tip, weekly tool video, starter prompt packs, monthly open Q&A) and Premium at $10/month (full prompt library, courses, Book Briefs, member pricing)
-- Live sessions: a build session every Thursday, 6:00 PM ET, at Collaboration Central, Charlotte, NC; plus a monthly Automation Lab
+- Live sessions: a build session on the 1st Thursday of the month and a Training session on the 2nd Thursday, 6:00 PM ET, at Collaboration Central, Charlotte, NC; plus a monthly Automation Lab
 - Contact: grow@buildaifromhere.com · (704) 900-1645
 
 ## Main pages
 
-- [Home](https://buildaifromhere.com/): Start here — the audit, the community, the tools, and the weekly Thursday build sessions.
-- [AI Consulting](https://buildaifromhere.com/consulting): The Pro AI Audit ($199, book first, pay after), Build Sprints, and the Team Program.
+- [Home](https://buildaifromhere.com/): Start here — the audit, the community, the tools, and the monthly Thursday build sessions.
+- [AI Consulting](https://buildaifromhere.com/consulting): The Pro AI Audit ($199, book first, pay after), Build It For You, and the Team Program.
 - [Community](https://buildaifromhere.com/community): The Skool community — Free and Premium ($10/month) tiers explained.
 - [Our Tools](https://buildaifromhere.com/tools): The software we have built and run ourselves.
 - [Charlotte](https://buildaifromhere.com/charlotte): Local programs — Thursday build sessions, the Automation Lab, the Builder's Cohort, Build School, and AI Breakfast (planned).
@@ -23,7 +23,7 @@ Key facts:
 
 ## Offers
 
-- Pro AI Audit — $199: [Consulting](https://buildaifromhere.com/consulting) · Book: https://cal.com/franklinbellamy/build-ai-from-here (book first, pay after; Build Sprints and the Team Program are scoped after the audit)
+- Pro AI Audit — $199: [Consulting](https://buildaifromhere.com/consulting) · Book: https://cal.com/franklinbellamy/build-ai-from-here (book first, pay after; Build It For You and the Team Program are scoped after the audit)
 - Community membership — Free, or Premium $10/month: https://www.skool.com/build-ai-from-here-5063
 
 ## Our tools

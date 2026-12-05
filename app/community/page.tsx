@@ -23,7 +23,7 @@ export default function CommunityPage() {
       <PageHero
         tag="The community"
         title="Learn it a little at a time, with people like you."
-        intro="The community is where the everyday learning happens: one small tip a day, one tool shown working each week, and a live build session every Thursday. Start free — stay as long as it's useful."
+        intro="The community is where the everyday learning happens: one small tip a day, one tool shown working each week, a live build session on the first Thursday of the month, and Training on the second Thursday. Start free — stay as long as it's useful."
         theme="clubhouse"
         note="One small win at a time."
         motifVariant={2}

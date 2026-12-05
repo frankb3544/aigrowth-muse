@@ -11,8 +11,9 @@ const HOUR = 60 * MINUTE;
 const DAY = 24 * HOUR;
 
 /**
- * Live countdown to the next Thursday 6:00 PM (America/New_York) build
- * session. Until the first interval tick lands, it renders the static
+ * Live countdown to the next live build session: the first Thursday
+ * of the month, 6:00 PM (America/New_York). Until the first interval
+ * tick lands, it renders the static
  * fallback — no wall-clock reads happen during render.
  */
 export default function Countdown() {
@@ -53,7 +54,7 @@ export default function Countdown() {
         {units ? (
           <div
             role="timer"
-            aria-label="Time until the next Thursday session"
+            aria-label="Time until the next build session"
             className="mt-8 flex justify-center gap-3 sm:gap-4"
           >
             {units.map((unit) => (
@@ -72,7 +73,7 @@ export default function Countdown() {
           </div>
         ) : (
           <p className="mt-8 font-hand text-3xl text-brand-orange">
-            Every Thursday · 6:00 PM ET
+            1st Thursday of the month · 6:00 PM ET
           </p>
         )}
 

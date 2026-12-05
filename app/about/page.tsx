@@ -40,7 +40,7 @@ export default function AboutPage() {
             <article className="tape relative rounded-3xl border-2 border-brand-navy/15 bg-brand-paper/80 p-7 shadow-lg shadow-brand-navy/8">
               <SectionTag>Amplify</SectionTag>
               <h2 className="mt-3 font-display text-2xl font-black text-brand-navy-deep">
-                Amplify what grows you
+                Amplify what grows
               </h2>
               <p className="mt-3 leading-7 text-brand-navy-deep/75">
                 The good work you already do deserves to be seen. Content
@@ -56,7 +56,7 @@ export default function AboutPage() {
               <p className="mt-3 leading-7 text-brand-navy-deep/75">
                 Nothing we build is a black box. Every system comes with plain
                 instructions and a person who will show you again — in the
-                community, on Thursdays, or with your whole team.
+                community, at the monthly sessions, or with your whole team.
               </p>
             </article>
           </div>

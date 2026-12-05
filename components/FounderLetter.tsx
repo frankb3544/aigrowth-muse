@@ -19,8 +19,8 @@ export default function FounderLetter() {
               So that&apos;s the deal here. No coding. No overwhelm. No
               40-video course you&apos;ll never finish. We find the one thing
               slowing you down, fix that first, and build from there — one
-              small win at a time. Every Thursday, you can watch me do exactly
-              that, live, at Collaboration Central.
+              small win at a time. On the first Thursday of every month, you
+              can watch me do exactly that, live, at Collaboration Central.
             </p>
             <p>
               Start free in the community, or book an audit and let&apos;s

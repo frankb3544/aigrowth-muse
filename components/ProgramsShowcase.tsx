@@ -8,14 +8,17 @@ import { formatSessionDate, nextSessionTimestamp } from "./nextSession";
 /**
  * Homepage Charlotte showcase: an animated "month rhythm" calendar plus
  * the program cards. The calendar is a schematic generic month — it shows
- * the weekly/monthly rhythm (Thursdays lit, one Lab day, one Planned
- * breakfast), never real dated events.
+ * the monthly rhythm (the 1st Thursday lit for the live build, the 2nd
+ * Thursday marked for Training, one Lab day, one Planned breakfast),
+ * never real dated events.
  */
 
 const WEEK_HEAD = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const DAYS_IN_MONTH = 30;
-// Generic month starting on a Sunday: Thursdays fall in column 4.
-const isThursday = (day: number) => (day - 1) % 7 === 4;
+// Generic month starting on a Sunday: Thursdays fall in column 4, so
+// the 1st Thursday is day 4 and the 2nd Thursday is day 11.
+const isFirstThursday = (day: number) => day === 4;
+const isSecondThursday = (day: number) => day === 11;
 const LAB_DAY = 17;
 const BREAKFAST_DAY = 24;
 
@@ -50,7 +53,8 @@ function MonthRhythm({ visible }: { visible: boolean }) {
               if (day === null) {
                 return <span key={`blank-${index}`} className="aspect-square" />;
               }
-              const thursday = isThursday(day);
+              const build = isFirstThursday(day);
+              const training = isSecondThursday(day);
               const lab = day === LAB_DAY;
               const breakfast = day === BREAKFAST_DAY;
               return (
@@ -60,13 +64,15 @@ function MonthRhythm({ visible }: { visible: boolean }) {
                   className={`rise-item flex aspect-square items-center justify-center rounded-lg text-sm font-bold ${
                     visible ? "is-visible" : ""
                   } ${
-                    thursday
+                    build
                       ? `bg-brand-orange font-extrabold text-white ${visible ? "pulse-soft" : ""}`
-                      : lab
-                        ? "bg-brand-amber font-extrabold text-brand-navy-deep"
-                        : breakfast
-                          ? "border-2 border-dashed border-brand-navy/35 text-brand-navy-deep/55"
-                          : "bg-brand-navy/5 text-brand-navy-deep/60"
+                      : training
+                        ? "bg-brand-navy font-extrabold text-white"
+                        : lab
+                          ? "bg-brand-amber font-extrabold text-brand-navy-deep"
+                          : breakfast
+                            ? "border-2 border-dashed border-brand-navy/35 text-brand-navy-deep/55"
+                            : "bg-brand-navy/5 text-brand-navy-deep/60"
                   }`}
                 >
                   {day}
@@ -81,8 +87,8 @@ function MonthRhythm({ visible }: { visible: boolean }) {
             One month, our rhythm
           </h3>
           <p className="mt-3 leading-7 text-brand-navy-deep/75">
-            Every Thursday we build in public — plus one deeper Lab day a
-            month.
+            On the first Thursday we build in public; on the second, we
+            train — plus one deeper Lab day a month.
           </p>
           <ul className="mt-5 space-y-2.5 text-sm font-bold text-brand-navy-deep/75">
             <li className="flex items-center gap-2.5">
@@ -90,7 +96,14 @@ function MonthRhythm({ visible }: { visible: boolean }) {
                 aria-hidden="true"
                 className="h-3.5 w-3.5 shrink-0 rounded bg-brand-orange"
               />
-              Thursdays — live build session
+              1st Thursday — live build session
+            </li>
+            <li className="flex items-center gap-2.5">
+              <span
+                aria-hidden="true"
+                className="h-3.5 w-3.5 shrink-0 rounded bg-brand-navy"
+              />
+              2nd Thursday — Training session
             </li>
             <li className="flex items-center gap-2.5">
               <span
@@ -110,7 +123,7 @@ function MonthRhythm({ visible }: { visible: boolean }) {
           <p className="mt-5 text-sm font-extrabold text-brand-orange">
             {nextSession
               ? `Next session: ${nextSession} · 6:00 PM ET`
-              : "Every Thursday · 6:00 PM ET"}
+              : "1st Thursday of the month · 6:00 PM ET"}
           </p>
         </div>
       </div>

@@ -117,13 +117,44 @@ export const thursdayEventJsonLd = {
   "@type": "Event",
   name: "Thursday Build Session — we build in public",
   description:
-    "A live build session every Thursday at Collaboration Central in Charlotte, NC. Watch a real AI system get built in public, ask questions, and take the pattern home. Run by Build AI From Here.",
+    "A live build session on the first Thursday of every month at Collaboration Central in Charlotte, NC. Watch a real AI system get built in public, ask questions, and take the pattern home. Run by Build AI From Here.",
   eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
   eventStatus: "https://schema.org/EventScheduled",
   eventSchedule: {
     "@type": "Schedule",
-    repeatFrequency: "P1W",
+    repeatFrequency: "P1M",
     byDay: "https://schema.org/Thursday",
+    bySetPosition: 1,
+    startTime: "18:00:00",
+    scheduleTimezone: "America/New_York",
+  },
+  location: {
+    "@type": "Place",
+    name: "Collaboration Central",
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Charlotte",
+      addressRegion: "NC",
+      addressCountry: "US",
+    },
+  },
+  organizer: { "@id": ORG_ID },
+  url: `${SITE_URL}/charlotte`,
+};
+
+export const trainingEventJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  name: "Training Session — Build AI From Here",
+  description:
+    "A monthly Training session on the second Thursday of every month at Collaboration Central in Charlotte, NC. Plain-language AI training for your business — bring your questions. Run by Build AI From Here.",
+  eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+  eventStatus: "https://schema.org/EventScheduled",
+  eventSchedule: {
+    "@type": "Schedule",
+    repeatFrequency: "P1M",
+    byDay: "https://schema.org/Thursday",
+    bySetPosition: 2,
     startTime: "18:00:00",
     scheduleTimezone: "America/New_York",
   },

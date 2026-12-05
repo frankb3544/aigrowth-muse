@@ -22,7 +22,7 @@ export default function Proof({
             <p className="mt-4 text-lg leading-8 text-white/72">
               The numbers below are our own tools&apos; usage, reported by
               the people who run them — plus the room where we build in
-              public every week.
+              public every month.
             </p>
           </div>
 
@@ -88,13 +88,13 @@ export default function Proof({
             }`}
           >
             <p className="text-xs font-extrabold tracking-[0.18em] text-brand-orange uppercase">
-              Every Thursday · Collaboration Central
+              1st Thursday of the month · Collaboration Central
             </p>
             <h3 className="mt-3 font-display text-3xl font-black text-brand-navy-deep">
-              Built in Public, Thursdays
+              Built in Public, First Thursdays
             </h3>
             <p className="mt-4 leading-7.5 text-brand-navy-deep/78">
-              Frank&apos;s weekly live build session: one real system, built
+              Frank&apos;s monthly live build session: one real system, built
               from scratch, then taught step by step. It&apos;s where the
               community&apos;s tools and lessons come from — you see the whole
               thing, mistakes and all.

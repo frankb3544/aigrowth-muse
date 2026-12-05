@@ -55,7 +55,7 @@ function StatCard({
 
 /**
  * The proof dashboard: the two owner-reported usage numbers count up
- * when the cards scroll into view, next to the Thursday session card.
+ * when the cards scroll into view, next to the build session card.
  * Only those reported figures are shown — nothing modelled or projected.
  */
 export default function ProofStats() {
@@ -113,18 +113,18 @@ export default function ProofStats() {
         detail="Commission tracking for agents"
         value={counts.closepay}
         barClass="bg-brand-orange"
-        caption="Realtor usage up — and growing."
+        caption="Realtor usage up 30% and growing"
       />
       <StatCard
         name="NewConstructionInsider.net"
         detail="New-construction buyer resource"
         value={counts.insider}
         barClass="bg-brand-sky"
-        caption="Usage up across Charlotte-area communities."
+        caption="Usage up 25%"
       />
 
       <article className="card-lift flex flex-col rounded-3xl border border-brand-navy/12 bg-brand-paper p-7 text-brand-navy-deep shadow-lg shadow-black/25">
-        <h3 className="font-display text-2xl font-black">Built live, weekly</h3>
+        <h3 className="font-display text-2xl font-black">Built live, monthly</h3>
         <p className="mt-0.5 text-sm font-bold text-brand-navy-deep/55">
           Collaboration Central, Charlotte
         </p>
@@ -143,13 +143,13 @@ export default function ProofStats() {
           ))}
         </div>
         <p className="mt-4 leading-7 font-semibold text-brand-navy-deep/75">
-          A real system built live, every Thursday — mistakes and all, in
-          front of the room.
+          A real system built live on the first Thursday of the month —
+          mistakes and all, in front of the room.
         </p>
         <p className="mt-3 text-sm font-extrabold text-brand-orange">
           {nextSession
             ? `Next session: ${nextSession} · 6:00 PM ET`
-            : "Every Thursday · 6:00 PM ET"}
+            : "1st Thursday of the month · 6:00 PM ET"}
         </p>
       </article>
     </div>

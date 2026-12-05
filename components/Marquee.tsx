@@ -17,7 +17,7 @@ const ITEMS = [
 export default function Marquee() {
   return (
     <section
-      aria-label="Our tools and weekly sessions"
+      aria-label="Our tools and monthly sessions"
       className="marquee overflow-hidden bg-brand-navy-deep py-4"
     >
       <div className="marquee-track flex w-max">

@@ -9,7 +9,7 @@ export default function TrustBar() {
         <span aria-hidden="true" className="text-brand-amber">
           ·
         </span>
-        <span>Live build sessions every Thursday</span>
+        <span>Live builds on the 1st Thursday · Training on the 2nd Thursday of the month</span>
         <span aria-hidden="true" className="text-brand-amber">
           ·
         </span>

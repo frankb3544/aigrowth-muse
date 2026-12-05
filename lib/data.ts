@@ -171,7 +171,7 @@ export const properties: Property[] = [
     name: "NewConstructionInsider.net",
     href: "https://newconstructioninsider.net",
     description:
-      "Find new construction deals and incentives across the Charlotte area. 135 communities tracked, with builder incentives checked weekly — so buyers see the deals builders don't advertise.",
+      "Find new construction deals and incentives across the Charlotte area.",
     stat: "Usage up 25%",
   },
   {
@@ -385,7 +385,7 @@ export const posts: Post[] = [
       {
         heading: "What you walk away with",
         paragraphs: [
-          "One named bottleneck — the single thing costing you the most time or money — and a written plan with the top three automations to build, in order. Not a 40-page report. A short plan you could act on yourself, with the community, or with us in a Build Sprint.",
+          "One named bottleneck — the single thing costing you the most time or money — and a written plan with the top three automations to build, in order. Not a 40-page report. A short plan you could act on yourself, with the community, or with us in Build It For You.",
           "The point of the audit is order. Most businesses don't need ten new tools; they need the right one, first. Automate the bottleneck and the next one shows itself — that's the whole method.",
         ],
       },
@@ -425,9 +425,9 @@ export const posts: Post[] = [
     track: "Charlotte",
     title: "Thursdays, we build in public",
     description:
-      "Every Thursday at Collaboration Central in Charlotte, we build something real with AI — live, in a classroom — then teach how it works. Here's what a session looks like.",
+      "On the first Thursday of every month at Collaboration Central in Charlotte, we build something real with AI — live, in a classroom — then teach how it works. Here's what a session looks like.",
     intro:
-      "Most AI teaching is someone talking at slides. Ours is the opposite: every Thursday, in a real classroom at Collaboration Central in Charlotte, we build something real with AI — live, mistakes and all — and then teach exactly how it works.",
+      "Most AI teaching is someone talking at slides. Ours is the opposite: on the first Thursday of every month, in a real classroom at Collaboration Central in Charlotte, we build something real with AI — live, mistakes and all — and then teach exactly how it works.",
     sections: [
       {
         heading: "Build first, teach second",
@@ -437,15 +437,21 @@ export const posts: Post[] = [
         ],
       },
       {
+        heading: "Training, on the second Thursday",
+        paragraphs: [
+          "The month's other Thursday is Training: a plain-language session that slows the tools and patterns down even further, with time for your questions. Same room, same time — 6:00 PM at Collaboration Central.",
+        ],
+      },
+      {
         heading: "The Automation Lab",
         paragraphs: [
-          "Once a month, the Thursday session becomes the Automation Lab: one full automation, built live for one local business or nonprofit, with everybody in the room learning how it works as it comes together.",
+          "Once a month, the Automation Lab takes over the room: one full automation, built live for one local business or nonprofit, with everybody in the room learning how it works as it comes together.",
           "It's the fastest way we know to learn this stuff — watch a real thing get built for a real neighbour, then go build your version.",
         ],
       },
     ],
     closing:
-      "The community side lives on Skool, where the daily tips and weekly tool videos land between Thursdays. Join free, look around, and come build with us.",
+      "The community side lives on Skool, where the daily tips and weekly tool videos land between sessions. Join free, look around, and come build with us.",
   },
   {
     slug: "the-follow-up-gap",
@@ -606,7 +612,7 @@ export const faqs: Faq[] = [
   {
     question: "What happens after the audit?",
     answer:
-      "You get the written plan. From there it's your call: build it yourself with the plan in hand, learn alongside the community, or book a Build Sprint and we'll build the first system with you, in your own tools.",
+      "You get the written plan. From there it's your call: build it yourself with the plan in hand, learn alongside the community, or book Build It For You and we'll build the first system with you, in your own tools.",
   },
   {
     question: "Is the community really free?",
